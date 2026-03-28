@@ -1,0 +1,43 @@
+--- CAMPUS FOOD ORDERING SYSTEM API TESTS ---
+
+1. Creating Students...
+Created 3 students.
+
+2. Creating Menu Items...
+Created 5 menu items.
+
+3. Testing Menu Items Search (name="pizza")...
+Search results: 4 item(s) found. Name: Margherita Pizza
+
+4. Creating Orders...
+Created 3 orders.
+
+   Order 1 Total Price: 1300
+   Order 2 Total Price: 2000
+   Order 3 Total Price: 700
+
+5. Testing Order Update...
+Order status updated to: Preparing
+
+6. Testing Order Pagination...
+Pagination: page 1, limit 2, total items returned: 2
+
+7. Verifying Analytics Endpoints...
+Student Spending:
+   Bob Johnson: Spent 2000
+   Alice Smith: Spent 2000
+   Bob Johnson: Spent 2000
+
+Top Items:
+   Chocolate Cake: Sold 2
+   Cheeseburger: Sold 2
+   Cheeseburger: Sold 2
+
+ Daily Orders:
+   2026-03-28: 12 orders, Revenue: 16000
+
+Order Summary (Status Breakdown):
+   Pending: 8
+   Preparing: 4
+
+--- TESTS COMPLETED SUCCESSFULLY ---
